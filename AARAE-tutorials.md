@@ -13,3 +13,12 @@ In acoustic measurements using a microphone it is common to use a microphone cal
 
 AARAE audio objects have a field called ".cal" which contains gain values in decibels (one for each audio channel). The ".cal" value defines the relationship between the audio wave’s amplitude "a" and its level in decibels "L". The process of calibrating in AARAE involves setting the value of the ".cal" field for each channel. If ".cal" is set appropriately for a sound recording, the value of "L" in the following equation can be sound pressure level.  
 
+**Physical set-­‐up for calibration**  
+You will need:  
+- A measurement microphone a calibrator that fits the measurement microphone  
+- Knowledge of the sound pressure level produced by the calibrator (usually this is printed on the calibrator, sometimes with small corrections for atmospheric pressure etc)  
+The microphone needs to be connected appropriately to _AARAE_, using a reasonable gain structure. The gain structure of the  system must be fixed, since any variation of it will invalidate the calibration process (unless the variation is known and compensated for).  
+Depending on which calibration approach you use, you may be recording in _AARAE_, or using the ‘system calibration’ window, or recording in other software. Regardless of this, setting an appropriate gain structure (which does not produce peak clipping or unnecessary noise) is important.  
+Place the calibrator  n the microphone so that it fits securely. Turn the calibrator on, and if possible, leave the microphone and calibrator on a resilient surface so as to minimize noise from vibration. Then the calibration tone can either be recorded or analyzed by _AARAE _depending on what calibration method you are using.  
+
+
