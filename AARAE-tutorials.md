@@ -6,10 +6,10 @@ In acoustic measurements using a microphone it is common to use a microphone cal
 
 ## Overview of calibration in AARAE
 **System gain calibration (at the recording stage)**  
-- In this approach, a calibration tone is used to determine a calibration offset that characterises the gain of the recording/measurement system. Use this approach if you wish to make new recordings using a measurement microphone (with calibrator)  
+- In this approach, a calibration tone is used to determine a calibration offset that characterizes the gain of the recording/measurement system. Use this approach if you wish to make new recordings using a measurement microphone (with calibrator)  
 
 **Calibration of audio that has been loaded into AARAE**  
-- In this approach, prerecorded audio can be calibrated using a pre-­‐recorded calibration tone. However, there are variants of this approach that do not necessarily need a calibration tone (depending on the aim of the calibration procedure). Use this approach if you are analysing pre-­‐recorded audio (or using other software to make recordings, with subsequent analysis in AARAE). This method may also be the more useful when a large number of channels need to be calibrated  
+- In this approach, prerecorded audio can be calibrated using a prerecorded calibration tone. However, there are variants of this approach that do not necessarily need a calibration tone (depending on the aim of the calibration procedure). Use this approach if you are analysing pre-­‐recorded audio (or using other software to make recordings, with subsequent analysis in AARAE). This method may also be the more useful when a large number of channels need to be calibrated  
 
 AARAE audio objects have a field called ".cal" which contains gain values in decibels (one for each audio channel). The ".cal" value defines the relationship between the audio wave’s amplitude "a" and its level in decibels "L". The process of calibrating in AARAE involves setting the value of the ".cal" field for each channel. If ".cal" is set appropriately for a sound recording, the value of "L" in the following equation can be sound pressure level.  
 
